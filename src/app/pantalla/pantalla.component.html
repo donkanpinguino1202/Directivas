@@ -1,0 +1,17 @@
+<div class="contenedor">
+
+  <div *ngIf="items.length === 0">
+    No hay datos
+  </div>
+
+  <div *ngIf="items.length > 0">
+    <div *ngFor="let item of items" class="item">
+      {{ item }}
+    </div>
+  </div>
+
+  <p class="estado">
+    {{ estado }}
+  </p>
+
+</div>
